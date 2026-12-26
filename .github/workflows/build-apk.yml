@@ -2,10 +2,10 @@ name: Build Luma APK
 
 on:
   push:
-    branches:
-      - main
-      - master
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build-debug-apk:
@@ -25,7 +25,7 @@ jobs:
         uses: android-actions/setup-android@v3
 
       - name: Accept Android SDK licenses
-        run: yes | sdkmanager --licenses || true
+        run: yes | sdkmanager --licenses > /dev/null 2>&1 || true
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
@@ -33,7 +33,7 @@ jobs:
       - name: Prepare debug keystore
         run: |
           if [ -s debug.keystore.base64 ]; then
-            tr -d '\r\n' < debug.keystore.base64 | base64 -d > debug.keystore
+            tr -d '\r\n ' < debug.keystore.base64 | base64 -d > debug.keystore || rm -f debug.keystore
           fi
           if [ ! -s debug.keystore ]; then
             keytool -genkeypair -v \
@@ -53,10 +53,25 @@ jobs:
       - name: Build Debug APK
         run: ./gradlew assembleDebug --stacktrace
 
+      - name: Copy APK with friendly name
+        run: cp app/build/outputs/apk/debug/app-debug.apk Luma.apk
+
       - name: Upload Luma APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: Luma-APK
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: Luma.apk
           if-no-files-found: error
           retention-days: 30
+
+      - name: Publish APK to GitHub Releases
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="latest-apk"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" Luma.apk --clobber
+          else
+            gh release create "$TAG" Luma.apk --title "Luma Latest APK" --notes "Automatic Android build of Luma. Tap Luma.apk below to download and install."
+          fi
