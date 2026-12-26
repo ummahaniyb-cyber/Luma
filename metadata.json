@@ -1,0 +1,6 @@
+{
+  "name": "Luma",
+  "description": "Vertical photo viewer with custom film filters, live filtered camera, offline album imports, and direct social sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

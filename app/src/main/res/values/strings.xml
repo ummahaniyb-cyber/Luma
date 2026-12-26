@@ -1,0 +1,115 @@
+<resources>
+    <string name="app_name">Luma</string>
+
+    <!-- Navigation -->
+    <string name="nav_feed">Feed</string>
+    <string name="nav_albums">Albums</string>
+    <string name="nav_camera">Camera</string>
+    <string name="nav_filters">Filters</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Feed / Vertical Viewer -->
+    <string name="feed_title">Vertical Feed</string>
+    <string name="feed_all_photos">All Photos</string>
+    <string name="feed_favorites">Favorites</string>
+    <string name="feed_empty_title">Your vertical reel is ready</string>
+    <string name="feed_empty_subtitle">Import a phone album folder or pick photos from your gallery to swipe vertically with custom film filters — stored 100% offline.</string>
+    <string name="feed_import_folder">Import Album Folder</string>
+    <string name="feed_pick_photos">Pick from Gallery</string>
+    <string name="feed_open_camera">Open Camera</string>
+    <string name="feed_swipe_hint">Swipe up or down · Double-tap to favorite · Pinch to zoom</string>
+    <string name="feed_offline_badge">Offline</string>
+
+    <!-- Albums -->
+    <string name="albums_title">Albums</string>
+    <string name="albums_subtitle">Preserved offline from your device folders</string>
+    <string name="albums_import_folder">Import Folder</string>
+    <string name="albums_pick_gallery">Add Photos</string>
+    <string name="albums_new_album">New Album</string>
+    <string name="albums_empty_title">No albums imported yet</string>
+    <string name="albums_empty_subtitle">Select any folder on your phone (like DCIM/Camera or Screenshots) to import it directly just as it is, or pick photos from your gallery into a custom offline album.</string>
+    <string name="albums_count_format">%1$d photos</string>
+    <string name="albums_offline_summary">%1$d albums · %2$d photos offline · %3$s</string>
+    <string name="albums_delete_confirm_title">Remove album?</string>
+    <string name="albums_delete_confirm_body">This removes the offline copy from Luma. Your original photos on your phone are untouched.</string>
+    <string name="albums_importing">Importing offline copies…</string>
+    <string name="albums_import_done">Imported %1$d photos into \"%2$s\"</string>
+    <string name="albums_import_none">No supported images found in that folder</string>
+    <string name="albums_rename">Rename</string>
+    <string name="albums_delete">Remove</string>
+    <string name="albums_create_title">Create Album</string>
+    <string name="albums_name_hint">Album name</string>
+    <string name="albums_pick_into">Pick photos to add</string>
+
+    <!-- Camera -->
+    <string name="camera_permission_title">Camera access needed</string>
+    <string name="camera_permission_body">Grant camera permission to capture vertical shots with live film filters saved directly into your offline albums.</string>
+    <string name="camera_permission_grant">Allow Camera</string>
+    <string name="camera_capture">Capture photo</string>
+    <string name="camera_switch">Switch camera</string>
+    <string name="camera_flash">Toggle flash</string>
+    <string name="camera_saved_toast">Saved to \"%1$s\"</string>
+    <string name="camera_error_capture">Could not capture photo. Please try again.</string>
+
+    <!-- Filters -->
+    <string name="filters_title">Filter Lab</string>
+    <string name="filters_subtitle">Craft &amp; save reusable looks for photos and live camera</string>
+    <string name="filters_create_new">New Preset</string>
+    <string name="filters_built_in">Curated Film Looks</string>
+    <string name="filters_custom">Your Custom Filters</string>
+    <string name="filters_intensity">Intensity</string>
+    <string name="filters_brightness">Exposure</string>
+    <string name="filters_contrast">Contrast</string>
+    <string name="filters_saturation">Saturation</string>
+    <string name="filters_warmth">Warmth</string>
+    <string name="filters_tint">Tint</string>
+    <string name="filters_vignette">Vignette</string>
+    <string name="filters_fade">Matte Fade</string>
+    <string name="filters_save_preset">Save Filter</string>
+    <string name="filters_preset_name">Filter name</string>
+    <string name="filters_reset">Reset</string>
+    <string name="filters_apply">Apply</string>
+    <string name="filters_delete">Delete</string>
+
+    <!-- Sharing & Actions -->
+    <string name="action_share">Share</string>
+    <string name="action_favorite">Favorite</string>
+    <string name="action_filter">Filter</string>
+    <string name="action_export_gallery">Save Copy</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_create">Create</string>
+    <string name="action_save">Save</string>
+    <string name="share_preparing">Preparing filtered image…</string>
+    <string name="share_chooser_title">Share to social media</string>
+    <string name="export_success">Saved filtered copy to Pictures/Luma</string>
+    <string name="export_failed">Could not save copy</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Appearance &amp; Storage</string>
+    <string name="settings_theme">Theme mode</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_gestures_title">Gesture Navigation</string>
+    <string name="settings_gestures_body">Swipe vertically to browse photos, double-tap to favorite, tap canvas to hide controls, pinch to zoom, and use edge-back gestures anywhere.</string>
+    <string name="settings_offline_title">Offline Storage</string>
+    <string name="settings_offline_desc">All imported albums and camera captures are stored locally inside Luma so you can view, filter, and share them completely offline.</string>
+    <string name="settings_clear_cache">Clear Share Cache</string>
+    <string name="settings_cache_cleared">Share cache cleared</string>
+    <string name="settings_privacy_title">Privacy-First Import</string>
+    <string name="settings_privacy_body">Luma uses Android\'s Photo Picker and Folder Selector instead of broad storage permissions, giving you full control over which albums and photos are imported.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_photo_preview">Vertical photo preview</string>
+    <string name="cd_album_cover">Album cover image</string>
+    <string name="cd_filter_preview">Filter preview thumbnail</string>
+    <string name="cd_empty_illustration">Stacked matte photo prints illustration</string>
+    <string name="cd_toggle_controls">Toggle photo controls</string>
+    <string name="cd_favorite_on">Remove from favorites</string>
+    <string name="cd_favorite_off">Add to favorites</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_compare_original">Hold to compare original</string>
+</resources>
